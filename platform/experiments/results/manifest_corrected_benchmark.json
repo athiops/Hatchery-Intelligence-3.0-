@@ -1,0 +1,25 @@
+{
+ "run_id": "59cdea42-7b21-4e77-a7ef-c84fa417e44f",
+ "config_id": "corrected_benchmark",
+ "seed": 0,
+ "scope": "SYNTHETIC SOFTWARE EVALUATION",
+ "input_hashes": {
+  "/home/claude/proj_b/data/processed/peerj_daily_survival.jsonl": "fed3883fcdc854a44a43bed2fee3c76d70af46caef4f86c5b65a135a0447e067"
+ },
+ "environment": {
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+  "packages": {
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "sklearn": "1.9.1",
+   "pydantic": "2.13.5",
+   "sqlalchemy": "2.1.10"
+  },
+  "git_commit": null
+ },
+ "model_version": null,
+ "metrics": {},
+ "started_at": "2026-12-26T11:50:21.436019+00:00",
+ "finished_at": "2026-12-26T11:50:21.436065+00:00"
+}

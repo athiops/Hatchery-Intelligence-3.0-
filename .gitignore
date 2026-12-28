@@ -1,0 +1,30 @@
+# Exclude manuscript and documentation folders (only research & code uploaded)
+/manuscript/
+/documentation/
+/HI3_FULL_ANALYSIS_AND_SESSION_REPORT.md
+
+# Dependencies & build artefacts
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+platform/web/AGENTS.md
+
+# Python cache & test artefacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Environment & secrets (keep .env.example)
+.env
+.env.local
+.env.*.local
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+~WRL*.tmp
+*.tmp

@@ -1,0 +1,25 @@
+{
+ "run_id": "d6046309-93b1-4597-ad3c-dfbc42df81c4",
+ "config_id": "ha2023_extraction",
+ "seed": 0,
+ "scope": "SYNTHETIC SOFTWARE EVALUATION",
+ "input_hashes": {
+  "/home/claude/proj_b/data/raw/vietnam_2023/jwas12945-sup-0001-tables.docx": "f5063d9ff6b2d2b1e58c7cbfc5072d44420bdb344aa93d557adf2f807ab49f3d"
+ },
+ "environment": {
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+  "packages": {
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "sklearn": "1.9.1",
+   "pydantic": "2.13.5",
+   "sqlalchemy": "2.1.10"
+  },
+  "git_commit": null
+ },
+ "model_version": null,
+ "metrics": {},
+ "started_at": "2026-12-26T11:50:21.431589+00:00",
+ "finished_at": "2026-12-26T11:50:21.431820+00:00"
+}

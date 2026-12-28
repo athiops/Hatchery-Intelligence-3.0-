@@ -1,0 +1,1032 @@
+{
+ "design": {
+  "seeds": 30,
+  "n_train": 400,
+  "n_eval": 200,
+  "strengths": [
+   0.5,
+   1.0,
+   2.0
+  ],
+  "features": 6,
+  "operating_point": "threshold at the 95th percentile of reference scores",
+  "expected_false_alarm_at_threshold": 0.05
+ },
+ "results": [
+  {
+   "detector": "isolation_forest",
+   "shift": "correlation_break",
+   "strength": 0.5,
+   "benign": false,
+   "auroc_median": 0.528,
+   "auroc_iqr": [
+    0.504,
+    0.548
+   ],
+   "flag_rate_median": 0.05
+  },
+  {
+   "detector": "isolation_forest",
+   "shift": "correlation_break",
+   "strength": 1.0,
+   "benign": false,
+   "auroc_median": 0.546,
+   "auroc_iqr": [
+    0.523,
+    0.565
+   ],
+   "flag_rate_median": 0.048
+  },
+  {
+   "detector": "isolation_forest",
+   "shift": "correlation_break",
+   "strength": 2.0,
+   "benign": false,
+   "auroc_median": 0.546,
+   "auroc_iqr": [
+    0.523,
+    0.565
+   ],
+   "flag_rate_median": 0.048
+  },
+  {
+   "detector": "isolation_forest",
+   "shift": "covariate_mean",
+   "strength": 0.5,
+   "benign": false,
+   "auroc_median": 0.619,
+   "auroc_iqr": [
+    0.596,
+    0.626
+   ],
+   "flag_rate_median": 0.117
+  },
+  {
+   "detector": "isolation_forest",
+   "shift": "covariate_mean",
+   "strength": 1.0,
+   "benign": false,
+   "auroc_median": 0.833,
+   "auroc_iqr": [
+    0.814,
+    0.852
+   ],
+   "flag_rate_median": 0.388
+  },
+  {
+   "detector": "isolation_forest",
+   "shift": "covariate_mean",
+   "strength": 2.0,
+   "benign": false,
+   "auroc_median": 0.995,
+   "auroc_iqr": [
+    0.992,
+    0.998
+   ],
+   "flag_rate_median": 0.985
+  },
+  {
+   "detector": "isolation_forest",
+   "shift": "covariate_variance",
+   "strength": 0.5,
+   "benign": false,
+   "auroc_median": 0.804,
+   "auroc_iqr": [
+    0.778,
+    0.819
+   ],
+   "flag_rate_median": 0.38
+  },
+  {
+   "detector": "isolation_forest",
+   "shift": "covariate_variance",
+   "strength": 1.0,
+   "benign": false,
+   "auroc_median": 0.924,
+   "auroc_iqr": [
+    0.908,
+    0.934
+   ],
+   "flag_rate_median": 0.688
+  },
+  {
+   "detector": "isolation_forest",
+   "shift": "covariate_variance",
+   "strength": 2.0,
+   "benign": false,
+   "auroc_median": 0.984,
+   "auroc_iqr": [
+    0.98,
+    0.988
+   ],
+   "flag_rate_median": 0.925
+  },
+  {
+   "detector": "isolation_forest",
+   "shift": "measurement_noise",
+   "strength": 0.5,
+   "benign": false,
+   "auroc_median": 0.605,
+   "auroc_iqr": [
+    0.589,
+    0.623
+   ],
+   "flag_rate_median": 0.105
+  },
+  {
+   "detector": "isolation_forest",
+   "shift": "measurement_noise",
+   "strength": 1.0,
+   "benign": false,
+   "auroc_median": 0.79,
+   "auroc_iqr": [
+    0.779,
+    0.812
+   ],
+   "flag_rate_median": 0.343
+  },
+  {
+   "detector": "isolation_forest",
+   "shift": "measurement_noise",
+   "strength": 2.0,
+   "benign": false,
+   "auroc_median": 0.958,
+   "auroc_iqr": [
+    0.951,
+    0.965
+   ],
+   "flag_rate_median": 0.823
+  },
+  {
+   "detector": "isolation_forest",
+   "shift": "quantisation",
+   "strength": 0.5,
+   "benign": false,
+   "auroc_median": 0.5,
+   "auroc_iqr": [
+    0.483,
+    0.527
+   ],
+   "flag_rate_median": 0.06
+  },
+  {
+   "detector": "isolation_forest",
+   "shift": "quantisation",
+   "strength": 1.0,
+   "benign": false,
+   "auroc_median": 0.538,
+   "auroc_iqr": [
+    0.513,
+    0.556
+   ],
+   "flag_rate_median": 0.073
+  },
+  {
+   "detector": "isolation_forest",
+   "shift": "quantisation",
+   "strength": 2.0,
+   "benign": false,
+   "auroc_median": 0.627,
+   "auroc_iqr": [
+    0.607,
+    0.652
+   ],
+   "flag_rate_median": 0.175
+  },
+  {
+   "detector": "isolation_forest",
+   "shift": "seasonal_benign",
+   "strength": 0.5,
+   "benign": true,
+   "auroc_median": 0.556,
+   "auroc_iqr": [
+    0.534,
+    0.574
+   ],
+   "flag_rate_median": 0.08
+  },
+  {
+   "detector": "isolation_forest",
+   "shift": "seasonal_benign",
+   "strength": 1.0,
+   "benign": true,
+   "auroc_median": 0.682,
+   "auroc_iqr": [
+    0.663,
+    0.706
+   ],
+   "flag_rate_median": 0.2
+  },
+  {
+   "detector": "isolation_forest",
+   "shift": "seasonal_benign",
+   "strength": 2.0,
+   "benign": true,
+   "auroc_median": 0.854,
+   "auroc_iqr": [
+    0.845,
+    0.863
+   ],
+   "flag_rate_median": 0.605
+  },
+  {
+   "detector": "isolation_forest",
+   "shift": "single_feature",
+   "strength": 0.5,
+   "benign": false,
+   "auroc_median": 0.52,
+   "auroc_iqr": [
+    0.49,
+    0.535
+   ],
+   "flag_rate_median": 0.065
+  },
+  {
+   "detector": "isolation_forest",
+   "shift": "single_feature",
+   "strength": 1.0,
+   "benign": false,
+   "auroc_median": 0.575,
+   "auroc_iqr": [
+    0.548,
+    0.595
+   ],
+   "flag_rate_median": 0.08
+  },
+  {
+   "detector": "isolation_forest",
+   "shift": "single_feature",
+   "strength": 2.0,
+   "benign": false,
+   "auroc_median": 0.729,
+   "auroc_iqr": [
+    0.715,
+    0.752
+   ],
+   "flag_rate_median": 0.145
+  },
+  {
+   "detector": "knn_distance",
+   "shift": "correlation_break",
+   "strength": 0.5,
+   "benign": false,
+   "auroc_median": 0.568,
+   "auroc_iqr": [
+    0.536,
+    0.584
+   ],
+   "flag_rate_median": 0.103
+  },
+  {
+   "detector": "knn_distance",
+   "shift": "correlation_break",
+   "strength": 1.0,
+   "benign": false,
+   "auroc_median": 0.603,
+   "auroc_iqr": [
+    0.568,
+    0.621
+   ],
+   "flag_rate_median": 0.13
+  },
+  {
+   "detector": "knn_distance",
+   "shift": "correlation_break",
+   "strength": 2.0,
+   "benign": false,
+   "auroc_median": 0.603,
+   "auroc_iqr": [
+    0.568,
+    0.621
+   ],
+   "flag_rate_median": 0.13
+  },
+  {
+   "detector": "knn_distance",
+   "shift": "covariate_mean",
+   "strength": 0.5,
+   "benign": false,
+   "auroc_median": 0.626,
+   "auroc_iqr": [
+    0.606,
+    0.643
+   ],
+   "flag_rate_median": 0.15
+  },
+  {
+   "detector": "knn_distance",
+   "shift": "covariate_mean",
+   "strength": 1.0,
+   "benign": false,
+   "auroc_median": 0.868,
+   "auroc_iqr": [
+    0.815,
+    0.892
+   ],
+   "flag_rate_median": 0.49
+  },
+  {
+   "detector": "knn_distance",
+   "shift": "covariate_mean",
+   "strength": 2.0,
+   "benign": false,
+   "auroc_median": 0.999,
+   "auroc_iqr": [
+    0.994,
+    0.999
+   ],
+   "flag_rate_median": 0.995
+  },
+  {
+   "detector": "knn_distance",
+   "shift": "covariate_variance",
+   "strength": 0.5,
+   "benign": false,
+   "auroc_median": 0.804,
+   "auroc_iqr": [
+    0.793,
+    0.822
+   ],
+   "flag_rate_median": 0.46
+  },
+  {
+   "detector": "knn_distance",
+   "shift": "covariate_variance",
+   "strength": 1.0,
+   "benign": false,
+   "auroc_median": 0.929,
+   "auroc_iqr": [
+    0.922,
+    0.94
+   ],
+   "flag_rate_median": 0.77
+  },
+  {
+   "detector": "knn_distance",
+   "shift": "covariate_variance",
+   "strength": 2.0,
+   "benign": false,
+   "auroc_median": 0.99,
+   "auroc_iqr": [
+    0.986,
+    0.993
+   ],
+   "flag_rate_median": 0.958
+  },
+  {
+   "detector": "knn_distance",
+   "shift": "measurement_noise",
+   "strength": 0.5,
+   "benign": false,
+   "auroc_median": 0.617,
+   "auroc_iqr": [
+    0.599,
+    0.638
+   ],
+   "flag_rate_median": 0.143
+  },
+  {
+   "detector": "knn_distance",
+   "shift": "measurement_noise",
+   "strength": 1.0,
+   "benign": false,
+   "auroc_median": 0.817,
+   "auroc_iqr": [
+    0.802,
+    0.83
+   ],
+   "flag_rate_median": 0.472
+  },
+  {
+   "detector": "knn_distance",
+   "shift": "measurement_noise",
+   "strength": 2.0,
+   "benign": false,
+   "auroc_median": 0.97,
+   "auroc_iqr": [
+    0.964,
+    0.976
+   ],
+   "flag_rate_median": 0.9
+  },
+  {
+   "detector": "knn_distance",
+   "shift": "quantisation",
+   "strength": 0.5,
+   "benign": false,
+   "auroc_median": 0.506,
+   "auroc_iqr": [
+    0.48,
+    0.526
+   ],
+   "flag_rate_median": 0.06
+  },
+  {
+   "detector": "knn_distance",
+   "shift": "quantisation",
+   "strength": 1.0,
+   "benign": false,
+   "auroc_median": 0.533,
+   "auroc_iqr": [
+    0.517,
+    0.554
+   ],
+   "flag_rate_median": 0.08
+  },
+  {
+   "detector": "knn_distance",
+   "shift": "quantisation",
+   "strength": 2.0,
+   "benign": false,
+   "auroc_median": 0.646,
+   "auroc_iqr": [
+    0.618,
+    0.672
+   ],
+   "flag_rate_median": 0.177
+  },
+  {
+   "detector": "knn_distance",
+   "shift": "seasonal_benign",
+   "strength": 0.5,
+   "benign": true,
+   "auroc_median": 0.562,
+   "auroc_iqr": [
+    0.537,
+    0.582
+   ],
+   "flag_rate_median": 0.095
+  },
+  {
+   "detector": "knn_distance",
+   "shift": "seasonal_benign",
+   "strength": 1.0,
+   "benign": true,
+   "auroc_median": 0.691,
+   "auroc_iqr": [
+    0.664,
+    0.73
+   ],
+   "flag_rate_median": 0.265
+  },
+  {
+   "detector": "knn_distance",
+   "shift": "seasonal_benign",
+   "strength": 2.0,
+   "benign": true,
+   "auroc_median": 0.865,
+   "auroc_iqr": [
+    0.84,
+    0.877
+   ],
+   "flag_rate_median": 0.66
+  },
+  {
+   "detector": "knn_distance",
+   "shift": "single_feature",
+   "strength": 0.5,
+   "benign": false,
+   "auroc_median": 0.518,
+   "auroc_iqr": [
+    0.493,
+    0.531
+   ],
+   "flag_rate_median": 0.07
+  },
+  {
+   "detector": "knn_distance",
+   "shift": "single_feature",
+   "strength": 1.0,
+   "benign": false,
+   "auroc_median": 0.57,
+   "auroc_iqr": [
+    0.55,
+    0.604
+   ],
+   "flag_rate_median": 0.1
+  },
+  {
+   "detector": "knn_distance",
+   "shift": "single_feature",
+   "strength": 2.0,
+   "benign": false,
+   "auroc_median": 0.754,
+   "auroc_iqr": [
+    0.729,
+    0.788
+   ],
+   "flag_rate_median": 0.28
+  },
+  {
+   "detector": "mahalanobis",
+   "shift": "correlation_break",
+   "strength": 0.5,
+   "benign": false,
+   "auroc_median": 0.579,
+   "auroc_iqr": [
+    0.552,
+    0.599
+   ],
+   "flag_rate_median": 0.133
+  },
+  {
+   "detector": "mahalanobis",
+   "shift": "correlation_break",
+   "strength": 1.0,
+   "benign": false,
+   "auroc_median": 0.615,
+   "auroc_iqr": [
+    0.587,
+    0.637
+   ],
+   "flag_rate_median": 0.15
+  },
+  {
+   "detector": "mahalanobis",
+   "shift": "correlation_break",
+   "strength": 2.0,
+   "benign": false,
+   "auroc_median": 0.615,
+   "auroc_iqr": [
+    0.587,
+    0.637
+   ],
+   "flag_rate_median": 0.15
+  },
+  {
+   "detector": "mahalanobis",
+   "shift": "covariate_mean",
+   "strength": 0.5,
+   "benign": false,
+   "auroc_median": 0.651,
+   "auroc_iqr": [
+    0.609,
+    0.661
+   ],
+   "flag_rate_median": 0.163
+  },
+  {
+   "detector": "mahalanobis",
+   "shift": "covariate_mean",
+   "strength": 1.0,
+   "benign": false,
+   "auroc_median": 0.888,
+   "auroc_iqr": [
+    0.831,
+    0.917
+   ],
+   "flag_rate_median": 0.562
+  },
+  {
+   "detector": "mahalanobis",
+   "shift": "covariate_mean",
+   "strength": 2.0,
+   "benign": false,
+   "auroc_median": 0.999,
+   "auroc_iqr": [
+    0.996,
+    1.0
+   ],
+   "flag_rate_median": 1.0
+  },
+  {
+   "detector": "mahalanobis",
+   "shift": "covariate_variance",
+   "strength": 0.5,
+   "benign": false,
+   "auroc_median": 0.818,
+   "auroc_iqr": [
+    0.803,
+    0.833
+   ],
+   "flag_rate_median": 0.44
+  },
+  {
+   "detector": "mahalanobis",
+   "shift": "covariate_variance",
+   "strength": 1.0,
+   "benign": false,
+   "auroc_median": 0.938,
+   "auroc_iqr": [
+    0.93,
+    0.947
+   ],
+   "flag_rate_median": 0.785
+  },
+  {
+   "detector": "mahalanobis",
+   "shift": "covariate_variance",
+   "strength": 2.0,
+   "benign": false,
+   "auroc_median": 0.991,
+   "auroc_iqr": [
+    0.989,
+    0.995
+   ],
+   "flag_rate_median": 0.965
+  },
+  {
+   "detector": "mahalanobis",
+   "shift": "measurement_noise",
+   "strength": 0.5,
+   "benign": false,
+   "auroc_median": 0.631,
+   "auroc_iqr": [
+    0.615,
+    0.651
+   ],
+   "flag_rate_median": 0.143
+  },
+  {
+   "detector": "mahalanobis",
+   "shift": "measurement_noise",
+   "strength": 1.0,
+   "benign": false,
+   "auroc_median": 0.836,
+   "auroc_iqr": [
+    0.82,
+    0.848
+   ],
+   "flag_rate_median": 0.495
+  },
+  {
+   "detector": "mahalanobis",
+   "shift": "measurement_noise",
+   "strength": 2.0,
+   "benign": false,
+   "auroc_median": 0.975,
+   "auroc_iqr": [
+    0.971,
+    0.979
+   ],
+   "flag_rate_median": 0.91
+  },
+  {
+   "detector": "mahalanobis",
+   "shift": "quantisation",
+   "strength": 0.5,
+   "benign": false,
+   "auroc_median": 0.509,
+   "auroc_iqr": [
+    0.484,
+    0.526
+   ],
+   "flag_rate_median": 0.057
+  },
+  {
+   "detector": "mahalanobis",
+   "shift": "quantisation",
+   "strength": 1.0,
+   "benign": false,
+   "auroc_median": 0.543,
+   "auroc_iqr": [
+    0.523,
+    0.564
+   ],
+   "flag_rate_median": 0.08
+  },
+  {
+   "detector": "mahalanobis",
+   "shift": "quantisation",
+   "strength": 2.0,
+   "benign": false,
+   "auroc_median": 0.655,
+   "auroc_iqr": [
+    0.633,
+    0.677
+   ],
+   "flag_rate_median": 0.182
+  },
+  {
+   "detector": "mahalanobis",
+   "shift": "seasonal_benign",
+   "strength": 0.5,
+   "benign": true,
+   "auroc_median": 0.566,
+   "auroc_iqr": [
+    0.547,
+    0.596
+   ],
+   "flag_rate_median": 0.098
+  },
+  {
+   "detector": "mahalanobis",
+   "shift": "seasonal_benign",
+   "strength": 1.0,
+   "benign": true,
+   "auroc_median": 0.715,
+   "auroc_iqr": [
+    0.678,
+    0.748
+   ],
+   "flag_rate_median": 0.3
+  },
+  {
+   "detector": "mahalanobis",
+   "shift": "seasonal_benign",
+   "strength": 2.0,
+   "benign": true,
+   "auroc_median": 0.873,
+   "auroc_iqr": [
+    0.85,
+    0.886
+   ],
+   "flag_rate_median": 0.68
+  },
+  {
+   "detector": "mahalanobis",
+   "shift": "single_feature",
+   "strength": 0.5,
+   "benign": false,
+   "auroc_median": 0.519,
+   "auroc_iqr": [
+    0.501,
+    0.541
+   ],
+   "flag_rate_median": 0.065
+  },
+  {
+   "detector": "mahalanobis",
+   "shift": "single_feature",
+   "strength": 1.0,
+   "benign": false,
+   "auroc_median": 0.585,
+   "auroc_iqr": [
+    0.565,
+    0.615
+   ],
+   "flag_rate_median": 0.103
+  },
+  {
+   "detector": "mahalanobis",
+   "shift": "single_feature",
+   "strength": 2.0,
+   "benign": false,
+   "auroc_median": 0.775,
+   "auroc_iqr": [
+    0.754,
+    0.81
+   ],
+   "flag_rate_median": 0.312
+  },
+  {
+   "detector": "univariate_range",
+   "shift": "correlation_break",
+   "strength": 0.5,
+   "benign": false,
+   "auroc_median": 0.501,
+   "auroc_iqr": [
+    0.495,
+    0.506
+   ],
+   "flag_rate_median": 0.03
+  },
+  {
+   "detector": "univariate_range",
+   "shift": "correlation_break",
+   "strength": 1.0,
+   "benign": false,
+   "auroc_median": 0.501,
+   "auroc_iqr": [
+    0.495,
+    0.506
+   ],
+   "flag_rate_median": 0.03
+  },
+  {
+   "detector": "univariate_range",
+   "shift": "correlation_break",
+   "strength": 2.0,
+   "benign": false,
+   "auroc_median": 0.501,
+   "auroc_iqr": [
+    0.495,
+    0.506
+   ],
+   "flag_rate_median": 0.03
+  },
+  {
+   "detector": "univariate_range",
+   "shift": "covariate_mean",
+   "strength": 0.5,
+   "benign": false,
+   "auroc_median": 0.514,
+   "auroc_iqr": [
+    0.505,
+    0.519
+   ],
+   "flag_rate_median": 0.055
+  },
+  {
+   "detector": "univariate_range",
+   "shift": "covariate_mean",
+   "strength": 1.0,
+   "benign": false,
+   "auroc_median": 0.57,
+   "auroc_iqr": [
+    0.553,
+    0.595
+   ],
+   "flag_rate_median": 0.158
+  },
+  {
+   "detector": "univariate_range",
+   "shift": "covariate_mean",
+   "strength": 2.0,
+   "benign": false,
+   "auroc_median": 0.826,
+   "auroc_iqr": [
+    0.802,
+    0.869
+   ],
+   "flag_rate_median": 0.673
+  },
+  {
+   "detector": "univariate_range",
+   "shift": "covariate_variance",
+   "strength": 0.5,
+   "benign": false,
+   "auroc_median": 0.627,
+   "auroc_iqr": [
+    0.611,
+    0.642
+   ],
+   "flag_rate_median": 0.28
+  },
+  {
+   "detector": "univariate_range",
+   "shift": "covariate_variance",
+   "strength": 1.0,
+   "benign": false,
+   "auroc_median": 0.78,
+   "auroc_iqr": [
+    0.759,
+    0.798
+   ],
+   "flag_rate_median": 0.58
+  },
+  {
+   "detector": "univariate_range",
+   "shift": "covariate_variance",
+   "strength": 2.0,
+   "benign": false,
+   "auroc_median": 0.94,
+   "auroc_iqr": [
+    0.924,
+    0.951
+   ],
+   "flag_rate_median": 0.885
+  },
+  {
+   "detector": "univariate_range",
+   "shift": "measurement_noise",
+   "strength": 0.5,
+   "benign": false,
+   "auroc_median": 0.518,
+   "auroc_iqr": [
+    0.511,
+    0.523
+   ],
+   "flag_rate_median": 0.06
+  },
+  {
+   "detector": "univariate_range",
+   "shift": "measurement_noise",
+   "strength": 1.0,
+   "benign": false,
+   "auroc_median": 0.596,
+   "auroc_iqr": [
+    0.58,
+    0.615
+   ],
+   "flag_rate_median": 0.22
+  },
+  {
+   "detector": "univariate_range",
+   "shift": "measurement_noise",
+   "strength": 2.0,
+   "benign": false,
+   "auroc_median": 0.852,
+   "auroc_iqr": [
+    0.836,
+    0.87
+   ],
+   "flag_rate_median": 0.715
+  },
+  {
+   "detector": "univariate_range",
+   "shift": "quantisation",
+   "strength": 0.5,
+   "benign": false,
+   "auroc_median": 0.503,
+   "auroc_iqr": [
+    0.495,
+    0.508
+   ],
+   "flag_rate_median": 0.025
+  },
+  {
+   "detector": "univariate_range",
+   "shift": "quantisation",
+   "strength": 1.0,
+   "benign": false,
+   "auroc_median": 0.507,
+   "auroc_iqr": [
+    0.5,
+    0.515
+   ],
+   "flag_rate_median": 0.045
+  },
+  {
+   "detector": "univariate_range",
+   "shift": "quantisation",
+   "strength": 2.0,
+   "benign": false,
+   "auroc_median": 0.495,
+   "auroc_iqr": [
+    0.488,
+    0.5
+   ],
+   "flag_rate_median": 0.015
+  },
+  {
+   "detector": "univariate_range",
+   "shift": "seasonal_benign",
+   "strength": 0.5,
+   "benign": true,
+   "auroc_median": 0.51,
+   "auroc_iqr": [
+    0.499,
+    0.515
+   ],
+   "flag_rate_median": 0.042
+  },
+  {
+   "detector": "univariate_range",
+   "shift": "seasonal_benign",
+   "strength": 1.0,
+   "benign": true,
+   "auroc_median": 0.541,
+   "auroc_iqr": [
+    0.527,
+    0.546
+   ],
+   "flag_rate_median": 0.098
+  },
+  {
+   "detector": "univariate_range",
+   "shift": "seasonal_benign",
+   "strength": 2.0,
+   "benign": true,
+   "auroc_median": 0.669,
+   "auroc_iqr": [
+    0.65,
+    0.685
+   ],
+   "flag_rate_median": 0.362
+  },
+  {
+   "detector": "univariate_range",
+   "shift": "single_feature",
+   "strength": 0.5,
+   "benign": false,
+   "auroc_median": 0.501,
+   "auroc_iqr": [
+    0.497,
+    0.51
+   ],
+   "flag_rate_median": 0.03
+  },
+  {
+   "detector": "univariate_range",
+   "shift": "single_feature",
+   "strength": 1.0,
+   "benign": false,
+   "auroc_median": 0.51,
+   "auroc_iqr": [
+    0.5,
+    0.523
+   ],
+   "flag_rate_median": 0.048
+  },
+  {
+   "detector": "univariate_range",
+   "shift": "single_feature",
+   "strength": 2.0,
+   "benign": false,
+   "auroc_median": 0.566,
+   "auroc_iqr": [
+    0.545,
+    0.62
+   ],
+   "flag_rate_median": 0.163
+  }
+ ],
+ "limitations": [
+  "All data here is synthetic. Nothing in this experiment demonstrates performance on real hatchery data.",
+  "The reference distribution is multivariate normal with a random covariance; real hatchery variables are skewed and bounded.",
+  "Shift strengths are arbitrary units of the reference standard deviation.",
+  "A detector's benign false-alarm rate is measured on one synthetic model of seasonality and will not transfer unexamined."
+ ],
+ "scope": "SYNTHETIC SOFTWARE EVALUATION"
+}

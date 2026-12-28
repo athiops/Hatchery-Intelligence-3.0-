@@ -1,0 +1,26 @@
+# Four services, one volume. The models container is deliberately absent:
+# its absence is a normal operating state, not an error (audit 16.1).
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: hatchery
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+      POSTGRES_DB: hatchery
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U hatchery"]
+      interval: 5s
+      retries: 10
+
+  api:
+    build: .
+    environment:
+      HATCHERY_DB_URL: postgresql+psycopg://hatchery:${POSTGRES_PASSWORD}@db:5432/hatchery
+      HATCHERY_JWT_SECRET: ${HATCHERY_JWT_SECRET:?set HATCHERY_JWT_SECRET}
+    depends_on:
+      db: {condition: service_healthy}
+    ports: ["8000:8000"]
+
+volumes:
+  pgdata:

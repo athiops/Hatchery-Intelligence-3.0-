@@ -1,0 +1,141 @@
+{
+ "summary": {
+  "persistence": {
+   "macro_mae_pp": 8.905,
+   "pooled_mae_pp": 9.27,
+   "mean_bias_pp": 9.006,
+   "n": 39,
+   "mae_by_regime": {
+    "with_antibiotic": 3.819,
+    "without_antibiotic": 13.942
+   }
+  },
+  "ridge_fixed": {
+   "macro_mae_pp": 9.936,
+   "pooled_mae_pp": 10.041,
+   "mean_bias_pp": -2.101,
+   "n": 39,
+   "mae_by_regime": {
+    "with_antibiotic": 11.02,
+    "without_antibiotic": 9.203
+   }
+  },
+  "drift_last_step": {
+   "macro_mae_pp": 5.012,
+   "pooled_mae_pp": 5.071,
+   "mean_bias_pp": 0.518,
+   "n": 39,
+   "mae_by_regime": {
+    "with_antibiotic": 4.182,
+    "without_antibiotic": 5.833
+   }
+  },
+  "ridge_plus_regime": {
+   "macro_mae_pp": 8.276,
+   "pooled_mae_pp": 8.452,
+   "mean_bias_pp": -0.762,
+   "n": 39,
+   "mae_by_regime": {
+    "with_antibiotic": 8.228,
+    "without_antibiotic": 8.643
+   }
+  }
+ },
+ "per_tank_macro_mae": {
+  "persistence": {
+   "With antibiotic tank A": 3.81,
+   "With antibiotic tank B": 3.631,
+   "With antibiotic tank C": 4.167,
+   "Without antibiotic tank A": 13.869,
+   "Without antibiotic tank B": 13.948,
+   "Without antibiotic tank C": 14.008
+  },
+  "ridge_fixed": {
+   "With antibiotic tank A": 10.491,
+   "With antibiotic tank B": 12.949,
+   "With antibiotic tank C": 8.568,
+   "Without antibiotic tank A": 12.058,
+   "Without antibiotic tank B": 9.082,
+   "Without antibiotic tank C": 6.468
+  },
+  "drift_last_step": {
+   "With antibiotic tank A": 4.444,
+   "With antibiotic tank B": 3.889,
+   "With antibiotic tank C": 4.236,
+   "Without antibiotic tank A": 6.171,
+   "Without antibiotic tank B": 5.417,
+   "Without antibiotic tank C": 5.913
+  },
+  "ridge_plus_regime": {
+   "With antibiotic tank A": 7.764,
+   "With antibiotic tank B": 9.966,
+   "With antibiotic tank C": 5.999,
+   "Without antibiotic tank A": 11.534,
+   "Without antibiotic tank B": 8.638,
+   "Without antibiotic tank C": 5.757
+  }
+ },
+ "comparisons": {
+  "ridge_fixed - persistence": {
+   "diff_pp": 1.031,
+   "ci95": [
+    -3.769,
+    5.824
+   ],
+   "bootstrap_p": 0.6695,
+   "tanks_favouring_first": "3/6",
+   "exact_sign_p": 1.0
+  },
+  "drift_last_step - persistence": {
+   "diff_pp": -3.894,
+   "ci95": [
+    -6.88,
+    -0.955
+   ],
+   "bootstrap_p": 0.0301,
+   "tanks_favouring_first": "3/6",
+   "exact_sign_p": 1.0
+  },
+  "drift_last_step - ridge_fixed": {
+   "diff_pp": -4.924,
+   "ci95": [
+    -6.972,
+    -2.851
+   ],
+   "bootstrap_p": 0.0,
+   "tanks_favouring_first": "6/6",
+   "exact_sign_p": 0.0312
+  },
+  "ridge_plus_regime - ridge_fixed": {
+   "diff_pp": -1.66,
+   "ci95": [
+    -2.476,
+    -0.864
+   ],
+   "bootstrap_p": 0.0,
+   "tanks_favouring_first": "6/6",
+   "exact_sign_p": 0.0312
+  }
+ },
+ "clusters": 6,
+ "note": "Intervals are a cluster bootstrap over 6 tanks. Audit 14.5 found that below about 5 clusters such an interval is not trustworthy and below 8 it is indicative only; 6 tanks sits in that regime, so the exact sign test across tanks is the more reliable statement here.",
+ "version_1_reproduction": {
+  "eligible_cases": 45,
+  "exclusions": {
+   "invalid_target": 1,
+   "invalid_history": 2,
+   "missing_history": 0
+  },
+  "baseline_only_windows": 6,
+  "paired_windows": 39,
+  "v1_reported": {
+   "persistence_macro_mae": 8.905,
+   "ridge_macro_mae": 9.936,
+   "eligible": 45,
+   "paired": 39,
+   "baseline_only": 6,
+   "excluded": 3
+  },
+  "reproduced": true
+ }
+}

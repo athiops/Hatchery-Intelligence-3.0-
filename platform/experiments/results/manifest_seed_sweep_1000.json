@@ -1,0 +1,23 @@
+{
+ "run_id": "f42c7953-5d55-46f8-8c6f-43f9338eae18",
+ "config_id": "seed_sweep_1000",
+ "seed": 1,
+ "scope": "SYNTHETIC SOFTWARE EVALUATION",
+ "input_hashes": {},
+ "environment": {
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+  "packages": {
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "sklearn": "1.9.1",
+   "pydantic": "2.13.5",
+   "sqlalchemy": "2.1.10"
+  },
+  "git_commit": null
+ },
+ "model_version": null,
+ "metrics": {},
+ "started_at": "2026-12-26T11:50:21.440166+00:00",
+ "finished_at": "2026-12-26T11:50:21.440209+00:00"
+}

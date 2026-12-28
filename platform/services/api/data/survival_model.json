@@ -1,0 +1,321 @@
+{
+ "generated_from": "results/pooled_survival.csv",
+ "rows_used": 172,
+ "rows_pooled": 231,
+ "studies_pooled": 4,
+ "studies_with_day": 2,
+ "units": 118,
+ "stages": [
+  "Egg",
+  "Mysis",
+  "Nauplii",
+  "Zoea",
+  "unknown"
+ ],
+ "treatments": [
+  "antibiotic",
+  "none"
+ ],
+ "days": [
+  -1,
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "predictions": {
+  "-1|Egg|none": 99.87,
+  "0|Nauplii|none": 99.8,
+  "0|unknown|antibiotic": 100.21,
+  "0|unknown|none": 100.25,
+  "1|Nauplii|none": 94.8,
+  "1|unknown|antibiotic": 99.79,
+  "1|unknown|none": 99.42,
+  "2|Zoea|none": 95.14,
+  "2|unknown|antibiotic": 97.0,
+  "2|unknown|none": 97.25,
+  "3|Zoea|none": 90.8,
+  "3|unknown|antibiotic": 95.03,
+  "3|unknown|none": 91.69,
+  "4|Zoea|none": 82.38,
+  "4|unknown|antibiotic": 94.37,
+  "4|unknown|none": 81.83,
+  "5|Zoea|none": 66.51,
+  "5|unknown|antibiotic": 90.92,
+  "5|unknown|none": 61.91,
+  "6|Zoea|none": 54.29,
+  "6|unknown|antibiotic": 82.49,
+  "6|unknown|none": 37.72,
+  "7|Mysis|none": 55.25,
+  "7|Zoea|none": 19.05,
+  "7|unknown|antibiotic": 76.32,
+  "7|unknown|none": 22.76,
+  "8|Mysis|none": 53.95,
+  "8|unknown|antibiotic": 73.31,
+  "8|unknown|none": 15.7,
+  "9|Mysis|none": 63.68,
+  "9|unknown|antibiotic": 72.76,
+  "9|unknown|none": 1.27
+ },
+ "grid_is_observed_only": true,
+ "combinations_served": 32,
+ "combinations_in_cross_product": 110,
+ "interval_pp": [
+  -13.0,
+  47.1
+ ],
+ "validation": {
+  "task1_within_study": {
+   "mean baseline": {
+    "mae": 21.237,
+    "r2": -0.019
+   },
+   "ridge": {
+    "mae": 14.344,
+    "r2": 0.547
+   },
+   "random forest": {
+    "mae": 10.096,
+    "r2": 0.7
+   },
+   "gradient boosting": {
+    "mae": 9.876,
+    "r2": 0.71
+   }
+  },
+  "task1_leave_one_study_out": {
+   "mean baseline": {
+    "mae": 21.21,
+    "r2": -0.016
+   },
+   "ridge": {
+    "mae": 19.48,
+    "r2": 0.286
+   },
+   "random forest": {
+    "mae": 18.786,
+    "r2": 0.038
+   },
+   "gradient boosting": {
+    "mae": 19.086,
+    "r2": 0.012
+   }
+  },
+  "task2_label_leakage": {
+   "majority baseline": {
+    "accuracy": 0.586,
+    "auc": 0.5
+   },
+   "logistic regression": {
+    "accuracy": 0.901,
+    "auc": 0.903
+   },
+   "random forest": {
+    "accuracy": 0.946,
+    "auc": 0.982
+   }
+  }
+ },
+ "observed": [
+  {
+   "study": "peerj_15201",
+   "day": 0,
+   "mean": 100.0,
+   "min": 100.0,
+   "max": 100.0,
+   "n": 6
+  },
+  {
+   "study": "peerj_15201",
+   "day": 1,
+   "mean": 100.0,
+   "min": 100.0,
+   "max": 100.0,
+   "n": 6
+  },
+  {
+   "study": "peerj_15201",
+   "day": 2,
+   "mean": 97.13,
+   "min": 92.36,
+   "max": 100.0,
+   "n": 6
+  },
+  {
+   "study": "peerj_15201",
+   "day": 3,
+   "mean": 93.12,
+   "min": 86.81,
+   "max": 97.22,
+   "n": 6
+  },
+  {
+   "study": "peerj_15201",
+   "day": 4,
+   "mean": 86.83,
+   "min": 74.86,
+   "max": 101.25,
+   "n": 6
+  },
+  {
+   "study": "peerj_15201",
+   "day": 5,
+   "mean": 76.09,
+   "min": 55.0,
+   "max": 97.92,
+   "n": 6
+  },
+  {
+   "study": "peerj_15201",
+   "day": 6,
+   "mean": 60.51,
+   "min": 35.56,
+   "max": 85.0,
+   "n": 6
+  },
+  {
+   "study": "peerj_15201",
+   "day": 7,
+   "mean": 50.72,
+   "min": 18.75,
+   "max": 77.64,
+   "n": 6
+  },
+  {
+   "study": "peerj_15201",
+   "day": 8,
+   "mean": 44.87,
+   "min": 12.04,
+   "max": 76.67,
+   "n": 6
+  },
+  {
+   "study": "peerj_15201",
+   "day": 9,
+   "mean": 36.57,
+   "min": 0.0,
+   "max": 73.33,
+   "n": 6
+  },
+  {
+   "study": "plos_2025",
+   "day": -1,
+   "mean": 100.0,
+   "min": 100.0,
+   "max": 100.0,
+   "n": 2
+  },
+  {
+   "study": "plos_2025",
+   "day": 0,
+   "mean": 100.0,
+   "min": 100.0,
+   "max": 100.0,
+   "n": 2
+  },
+  {
+   "study": "plos_2025",
+   "day": 1,
+   "mean": 94.69,
+   "min": 88.1,
+   "max": 100.0,
+   "n": 9
+  },
+  {
+   "study": "plos_2025",
+   "day": 2,
+   "mean": 95.2,
+   "min": 85.6,
+   "max": 101.7,
+   "n": 9
+  },
+  {
+   "study": "plos_2025",
+   "day": 3,
+   "mean": 90.91,
+   "min": 80.0,
+   "max": 98.0,
+   "n": 9
+  },
+  {
+   "study": "plos_2025",
+   "day": 4,
+   "mean": 82.89,
+   "min": 54.8,
+   "max": 109.1,
+   "n": 15
+  },
+  {
+   "study": "plos_2025",
+   "day": 5,
+   "mean": 66.57,
+   "min": 27.0,
+   "max": 91.1,
+   "n": 15
+  },
+  {
+   "study": "plos_2025",
+   "day": 6,
+   "mean": 54.18,
+   "min": 7.2,
+   "max": 80.7,
+   "n": 15
+  },
+  {
+   "study": "plos_2025",
+   "day": 7,
+   "mean": 47.57,
+   "min": 3.5,
+   "max": 80.0,
+   "n": 15
+  },
+  {
+   "study": "plos_2025",
+   "day": 8,
+   "mean": 53.74,
+   "min": 5.9,
+   "max": 82.0,
+   "n": 12
+  },
+  {
+   "study": "plos_2025",
+   "day": 9,
+   "mean": 63.9,
+   "min": 37.4,
+   "max": 75.9,
+   "n": 9
+  }
+ ],
+ "sources": [
+  {
+   "id": "peerj_15201",
+   "doi": "10.7717/peerj.15201",
+   "rows": 60,
+   "what": "Six experimental tanks, daily counts, days 0-9"
+  },
+  {
+   "id": "plos_2025",
+   "doi": "10.1371/journal.pone.0335417",
+   "rows": 112,
+   "what": "Larval samples by rearing day and stage"
+  },
+  {
+   "id": "frontiers_2022",
+   "doi": "10.3389/fmicb.2022.838640",
+   "rows": 14,
+   "what": "Harvest survival per tank (no day; excluded from fitting)"
+  },
+  {
+   "id": "peerj_15795",
+   "doi": "10.7717/peerj.15795",
+   "rows": 45,
+   "what": "Syndrome visits with harvest survival (no day; excluded from fitting)"
+  }
+ ]
+}

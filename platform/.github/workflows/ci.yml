@@ -1,0 +1,28 @@
+name: ci
+
+# A leakage assertion failure fails the build and halts the study (audit 14.9).
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - name: Migration parity with Version 1 (seed 217)
+        run: python -m pytest tests/test_migration_seed217.py -q
+      - name: Leakage assertions L1-L10
+        run: python -m pytest tests/test_leakage_assertions.py -q
+      - name: Schema drift
+        run: python -m pytest tests/test_schema_parity.py -q
+      - name: Import graph
+        run: python -m pytest tests/test_import_graph.py -q
+      - name: Database constraints
+        run: python -m pytest tests/test_db_constraints.py -q
+      - name: API integration
+        run: python -m pytest tests/test_api.py -q
+      - name: Full suite
+        run: python -m pytest tests/ -q

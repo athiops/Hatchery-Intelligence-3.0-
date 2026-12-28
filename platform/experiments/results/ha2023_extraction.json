@@ -1,0 +1,1065 @@
+{
+ "extraction": {
+  "source_doi": "10.1111/jwas.12945",
+  "source_file": "jwas12945-sup-0001-tables.docx",
+  "tables_in_document": 3,
+  "susceptibility_table_shape": [
+   36,
+   13
+  ],
+  "isolates": 34,
+  "agents": [
+   "amoxicillin",
+   "cefalexin",
+   "ceftazidime",
+   "ciprofloxacin",
+   "colistin",
+   "doxycycline",
+   "erythromycin",
+   "florfenicol",
+   "flumequine",
+   "novobiocin",
+   "rifampicin",
+   "tetracycline"
+  ],
+  "antimicrobial_classes": [
+   "aminocoumarins",
+   "ansamycins",
+   "cephalosporins",
+   "fluoroquinolones",
+   "macrolides",
+   "penicillins",
+   "phenicols",
+   "polymyxins",
+   "quinolones",
+   "tetracyclines"
+  ],
+  "isolate_agent_rows": 408,
+  "unmapped_header_columns": [],
+  "limitations": [
+   "Isolates are from grow-out ponds, not a hatchery.",
+   "Shrimp were already symptomatic; there is no pre-onset interval.",
+   "No infection endpoint is linked to these isolates, so they cannot support any early-warning analysis.",
+   "The supplement does not state the breakpoint standard or its version, so interpretations are reported as published and not recomputed.",
+   "Agent-to-class assignment is standard but was applied by this pipeline, not by the source study."
+  ]
+ },
+ "unparsed_cells": [],
+ "validation": {
+  "checks": [
+   {
+    "claim": "isolates",
+    "published": 34,
+    "extracted": 34,
+    "match": true
+   },
+   {
+    "claim": "ceftazidime %R",
+    "published": 100.0,
+    "extracted": 100.0,
+    "match": true
+   },
+   {
+    "claim": "amoxicillin %R",
+    "published": 97.06,
+    "extracted": 97.06,
+    "match": true
+   },
+   {
+    "claim": "colistin %R",
+    "published": 74.0,
+    "extracted": 73.53,
+    "match": true
+   },
+   {
+    "claim": "erythromycin %R",
+    "published": 65.0,
+    "extracted": 64.71,
+    "match": true
+   },
+   {
+    "claim": "doxycycline %S",
+    "published": 94.0,
+    "extracted": 94.12,
+    "match": true
+   },
+   {
+    "claim": "florfenicol %S",
+    "published": 74.0,
+    "extracted": 73.53,
+    "match": true
+   },
+   {
+    "claim": "flumequine %S",
+    "published": 71.0,
+    "extracted": 91.18,
+    "match": false
+   },
+   {
+    "claim": "distinct resistance phenotypes",
+    "published": 27,
+    "extracted": 25,
+    "match": false
+   }
+  ],
+  "passed": 7,
+  "total": 9,
+  "all_passed": false,
+  "tolerance_pp": 1.5,
+  "note": "Percentages in the abstract are rounded, so a tolerance is applied. The phenotype count is exact and is the strongest single check: it depends on every cell in the table being read correctly."
+ },
+ "mdr": {
+  "resistant_only": {
+   "rule": "resistant_only",
+   "isolates": 34,
+   "mdr": 34,
+   "not_mdr": 0,
+   "mdr_pct": 100.0,
+   "class_count_distribution": {
+    "3": 9,
+    "4": 7,
+    "5": 12,
+    "6": 3,
+    "7": 3
+   }
+  },
+  "resistant_or_intermediate": {
+   "rule": "resistant_or_intermediate",
+   "isolates": 34,
+   "mdr": 34,
+   "not_mdr": 0,
+   "mdr_pct": 100.0,
+   "class_count_distribution": {
+    "4": 5,
+    "5": 4,
+    "6": 7,
+    "7": 10,
+    "8": 6,
+    "9": 2
+   }
+  }
+ },
+ "mdr_per_isolate": {
+  "resistant_only": {
+   "VBT1": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "cephalosporins",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 3,
+    "mdr": true
+   },
+   "VBT10": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "ansamycins",
+     "cephalosporins",
+     "penicillins"
+    ],
+    "class_count": 3,
+    "mdr": true
+   },
+   "VBT11": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "ansamycins",
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "polymyxins",
+     "tetracyclines"
+    ],
+    "class_count": 6,
+    "mdr": true
+   },
+   "VBT12": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 6,
+    "mdr": true
+   },
+   "VBT13": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 4,
+    "mdr": true
+   },
+   "VBT14": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 5,
+    "mdr": true
+   },
+   "VBT15": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "cephalosporins",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 3,
+    "mdr": true
+   },
+   "VBT16": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "cephalosporins",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 3,
+    "mdr": true
+   },
+   "VBT17": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "ansamycins",
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "phenicols",
+     "polymyxins"
+    ],
+    "class_count": 7,
+    "mdr": true
+   },
+   "VBT18": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 4,
+    "mdr": true
+   },
+   "VBT19": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "ansamycins",
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "phenicols"
+    ],
+    "class_count": 5,
+    "mdr": true
+   },
+   "VBT2": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "cephalosporins",
+     "penicillins"
+    ],
+    "class_count": 3,
+    "mdr": true
+   },
+   "VBT20": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "ansamycins",
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 5,
+    "mdr": true
+   },
+   "VBT21": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "polymyxins",
+     "tetracyclines"
+    ],
+    "class_count": 6,
+    "mdr": true
+   },
+   "VBT22": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "ansamycins",
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 5,
+    "mdr": true
+   },
+   "VBT23": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 5,
+    "mdr": true
+   },
+   "VBT24": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 5,
+    "mdr": true
+   },
+   "VBT25": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 4,
+    "mdr": true
+   },
+   "VBT26": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "cephalosporins",
+     "fluoroquinolones",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 4,
+    "mdr": true
+   },
+   "VBT27": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "ansamycins",
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 7,
+    "mdr": true
+   },
+   "VBT28": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "ansamycins",
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "phenicols",
+     "polymyxins",
+     "tetracyclines"
+    ],
+    "class_count": 7,
+    "mdr": true
+   },
+   "VBT29": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "cephalosporins",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 3,
+    "mdr": true
+   },
+   "VBT3": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "cephalosporins",
+     "penicillins",
+     "quinolones"
+    ],
+    "class_count": 3,
+    "mdr": true
+   },
+   "VBT30": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 4,
+    "mdr": true
+   },
+   "VBT31": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 4,
+    "mdr": true
+   },
+   "VBT32": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "cephalosporins",
+     "fluoroquinolones",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 4,
+    "mdr": true
+   },
+   "VBT33": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 5,
+    "mdr": true
+   },
+   "VBT34": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "cephalosporins",
+     "fluoroquinolones",
+     "penicillins",
+     "polymyxins",
+     "tetracyclines"
+    ],
+    "class_count": 5,
+    "mdr": true
+   },
+   "VBT4": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "ansamycins",
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "phenicols"
+    ],
+    "class_count": 5,
+    "mdr": true
+   },
+   "VBT5": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "polymyxins",
+     "tetracyclines"
+    ],
+    "class_count": 5,
+    "mdr": true
+   },
+   "VBT6": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "phenicols"
+    ],
+    "class_count": 5,
+    "mdr": true
+   },
+   "VBT7": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "cephalosporins",
+     "penicillins"
+    ],
+    "class_count": 3,
+    "mdr": true
+   },
+   "VBT8": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "ansamycins",
+     "cephalosporins",
+     "macrolides",
+     "penicillins"
+    ],
+    "class_count": 5,
+    "mdr": true
+   },
+   "VBT9": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "cephalosporins",
+     "penicillins"
+    ],
+    "class_count": 3,
+    "mdr": true
+   }
+  },
+  "resistant_or_intermediate": {
+   "VBT1": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "polymyxins",
+     "tetracyclines"
+    ],
+    "class_count": 5,
+    "mdr": true
+   },
+   "VBT10": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "ansamycins",
+     "cephalosporins",
+     "macrolides",
+     "penicillins"
+    ],
+    "class_count": 5,
+    "mdr": true
+   },
+   "VBT11": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "ansamycins",
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "polymyxins",
+     "tetracyclines"
+    ],
+    "class_count": 7,
+    "mdr": true
+   },
+   "VBT12": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "ansamycins",
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "polymyxins",
+     "tetracyclines"
+    ],
+    "class_count": 8,
+    "mdr": true
+   },
+   "VBT13": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "ansamycins",
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 7,
+    "mdr": true
+   },
+   "VBT14": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 6,
+    "mdr": true
+   },
+   "VBT15": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 4,
+    "mdr": true
+   },
+   "VBT16": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 4,
+    "mdr": true
+   },
+   "VBT17": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "ansamycins",
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "phenicols",
+     "polymyxins"
+    ],
+    "class_count": 8,
+    "mdr": true
+   },
+   "VBT18": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "ansamycins",
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 7,
+    "mdr": true
+   },
+   "VBT19": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "ansamycins",
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "phenicols",
+     "tetracyclines"
+    ],
+    "class_count": 7,
+    "mdr": true
+   },
+   "VBT2": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "phenicols",
+     "tetracyclines"
+    ],
+    "class_count": 6,
+    "mdr": true
+   },
+   "VBT20": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "ansamycins",
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "phenicols",
+     "polymyxins",
+     "tetracyclines"
+    ],
+    "class_count": 8,
+    "mdr": true
+   },
+   "VBT21": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "polymyxins",
+     "tetracyclines"
+    ],
+    "class_count": 7,
+    "mdr": true
+   },
+   "VBT22": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "ansamycins",
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "phenicols",
+     "polymyxins",
+     "quinolones",
+     "tetracyclines"
+    ],
+    "class_count": 9,
+    "mdr": true
+   },
+   "VBT23": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 6,
+    "mdr": true
+   },
+   "VBT24": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "ansamycins",
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "polymyxins",
+     "tetracyclines"
+    ],
+    "class_count": 8,
+    "mdr": true
+   },
+   "VBT25": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "phenicols",
+     "polymyxins",
+     "tetracyclines"
+    ],
+    "class_count": 8,
+    "mdr": true
+   },
+   "VBT26": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "cephalosporins",
+     "fluoroquinolones",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 5,
+    "mdr": true
+   },
+   "VBT27": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "ansamycins",
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "polymyxins",
+     "tetracyclines"
+    ],
+    "class_count": 8,
+    "mdr": true
+   },
+   "VBT28": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "ansamycins",
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "phenicols",
+     "polymyxins",
+     "tetracyclines"
+    ],
+    "class_count": 9,
+    "mdr": true
+   },
+   "VBT29": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "polymyxins",
+     "tetracyclines"
+    ],
+    "class_count": 6,
+    "mdr": true
+   },
+   "VBT3": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "quinolones"
+    ],
+    "class_count": 4,
+    "mdr": true
+   },
+   "VBT30": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "ansamycins",
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 6,
+    "mdr": true
+   },
+   "VBT31": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "polymyxins",
+     "tetracyclines"
+    ],
+    "class_count": 6,
+    "mdr": true
+   },
+   "VBT32": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "ansamycins",
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 7,
+    "mdr": true
+   },
+   "VBT33": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "ansamycins",
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "polymyxins"
+    ],
+    "class_count": 7,
+    "mdr": true
+   },
+   "VBT34": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "polymyxins",
+     "tetracyclines"
+    ],
+    "class_count": 7,
+    "mdr": true
+   },
+   "VBT4": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "ansamycins",
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "phenicols"
+    ],
+    "class_count": 6,
+    "mdr": true
+   },
+   "VBT5": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "polymyxins",
+     "tetracyclines"
+    ],
+    "class_count": 7,
+    "mdr": true
+   },
+   "VBT6": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "cephalosporins",
+     "macrolides",
+     "penicillins",
+     "phenicols"
+    ],
+    "class_count": 5,
+    "mdr": true
+   },
+   "VBT7": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "cephalosporins",
+     "macrolides",
+     "penicillins"
+    ],
+    "class_count": 4,
+    "mdr": true
+   },
+   "VBT8": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "ansamycins",
+     "cephalosporins",
+     "fluoroquinolones",
+     "macrolides",
+     "penicillins",
+     "quinolones"
+    ],
+    "class_count": 7,
+    "mdr": true
+   },
+   "VBT9": {
+    "agents_tested": 12,
+    "classes_tested": 10,
+    "non_susceptible_classes": [
+     "aminocoumarins",
+     "cephalosporins",
+     "macrolides",
+     "penicillins"
+    ],
+    "class_count": 4,
+    "mdr": true
+   }
+  }
+ },
+ "interpretation": "These are real, published, isolate-level susceptibility results, so MDR is assignable here in a way it is not for the project's Ecuador table, which stores counts only. They carry no infection endpoint and come from grow-out ponds, so they support the AMR pipeline and nothing about early warning."
+}
