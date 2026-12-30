@@ -1,7 +1,6 @@
 # Exclude manuscript and documentation folders (only research & code uploaded)
 /manuscript/
 /documentation/
-/HI3_FULL_ANALYSIS_AND_SESSION_REPORT.md
 
 # Dependencies & build artefacts
 node_modules/
